@@ -40,7 +40,7 @@ This project was created for **CMS 220 – Web Programming 1**. It is a frontend
 ## Project structure
 
 ```text
-creative-portfolio/
+.
 ├── index.html
 ├── about.html
 ├── contact.html
@@ -61,7 +61,7 @@ creative-portfolio/
 
 ## How to run locally
 
-1. Open the `creative-portfolio` folder.
+1. Open the repository folder.
 2. Start a simple local server, for example:
 
 ```bash
