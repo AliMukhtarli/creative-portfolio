@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Alex Morgan, a creative developer and UI designer based in London.">
+  <title>About | Alex Morgan</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved === "light" || saved === "dark"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="page-transition" data-page-transition aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Alex Morgan home">
+        <img class="brand-mark" src="assets/icons/favicon.svg" alt="">
+        AM.
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav" data-nav-links>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light mode">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 7 7 0 1 0 20 14.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 3v2M12 19v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M3 12h2M19 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container about-intro">
+        <div class="portrait-frame reveal">
+          <img src="assets/images/portrait.svg" alt="Abstract geometric portrait representing Alex Morgan">
+        </div>
+        <div class="reveal">
+          <p class="section-kicker">About</p>
+          <h1>About Alex Morgan.</h1>
+          <p class="hero-role">Creative Developer &amp; UI Designer</p>
+          <p class="section-lead">I am a London-based creative developer who enjoys turning ideas into interfaces that feel considered and human. I care about typography, spacing, accessibility, and the small interactions that make a product easier to trust.</p>
+          <p class="muted">After studying computer science, I started combining visual design with frontend development. I like working on products where the interface has to be both beautiful and practical.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-kicker">Education</p>
+          <h2 class="section-title">A computer science foundation.</h2>
+        </div>
+        <article class="info-card reveal">
+          <p class="meta-line">2021 – 2024</p>
+          <h3>BSc Computer Science</h3>
+          <p class="muted">University of Westminster</p>
+          <p>Studied programming, web development, human-computer interaction, and software design. Final projects focused on accessible interfaces and responsive websites.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-kicker">Experience</p>
+          <h2 class="section-title">Early roles that shaped my practice.</h2>
+        </div>
+        <div class="experience-grid">
+          <article class="info-card reveal">
+            <p class="meta-line">2024 – 2025</p>
+            <h3>Junior Frontend Developer</h3>
+            <p class="muted">Digital Studio</p>
+            <p>Built responsive marketing pages and product UI components, collaborated with designers, and improved layout consistency across client websites.</p>
+            <ul class="tech-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Git</li>
+            </ul>
+          </article>
+          <article class="info-card reveal">
+            <p class="meta-line">2023 – 2024</p>
+            <h3>Creative Developer Intern</h3>
+            <p class="muted">Pixel Works</p>
+            <p>Supported the design team with prototypes, prepared interface assets in Figma, and implemented small interactive sections for campaign websites.</p>
+            <ul class="tech-list">
+              <li>Figma</li>
+              <li>UI/UX</li>
+              <li>Responsive Design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="technical-skills">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-kicker">Technical skills</p>
+          <h2 class="section-title">The toolkit behind the work.</h2>
+          <p class="section-lead">Skill bars animate when this section enters the viewport.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal" style="--level: 92%;">
+            <div class="skill-head"><span>HTML5</span><span>92%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 90%;">
+            <div class="skill-head"><span>CSS3</span><span>90%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 84%;">
+            <div class="skill-head"><span>JavaScript</span><span>84%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 88%;">
+            <div class="skill-head"><span>Responsive Design</span><span>88%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 80%;">
+            <div class="skill-head"><span>Git &amp; GitHub</span><span>80%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 86%;">
+            <div class="skill-head"><span>UI/UX Design</span><span>86%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+          <article class="skill-card reveal" style="--level: 82%;">
+            <div class="skill-head"><span>Figma</span><span>82%</span></div>
+            <div class="skill-track" aria-hidden="true"><span class="skill-fill"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-kicker">Soft skills</p>
+          <h2 class="section-title">How I work with people and problems.</h2>
+        </div>
+        <div class="soft-skills-grid">
+          <article class="soft-skill-card reveal"><span>01</span><h3>Problem Solving</h3></article>
+          <article class="soft-skill-card reveal"><span>02</span><h3>Communication</h3></article>
+          <article class="soft-skill-card reveal"><span>03</span><h3>Teamwork</h3></article>
+          <article class="soft-skill-card reveal"><span>04</span><h3>Creativity</h3></article>
+          <article class="soft-skill-card reveal"><span>05</span><h3>Time Management</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-kicker">Career timeline</p>
+          <h2 class="section-title">Milestones so far.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-card">
+              <p class="meta-line">2021</p>
+              <h3>Started BSc Computer Science</h3>
+              <p class="muted">University of Westminster. Began building a foundation in programming and web technologies.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-card">
+              <p class="meta-line">2023 – 2024</p>
+              <h3>Creative Developer Intern</h3>
+              <p class="muted">Pixel Works. Combined Figma prototypes with early frontend implementation.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-card">
+              <p class="meta-line">2024</p>
+              <h3>Graduated with a BSc</h3>
+              <p class="muted">Completed the degree and focused more deeply on interface design and frontend craft.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-card">
+              <p class="meta-line">2024 – 2025</p>
+              <h3>Junior Frontend Developer</h3>
+              <p class="muted">Digital Studio. Delivered responsive client websites and reusable UI patterns.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">AM.</a>
+          <p class="muted">Creative developer and UI designer crafting calm, expressive digital products.</p>
+        </div>
+        <div>
+          <h2>Navigate</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Social</h2>
+          <ul class="social-links">
+            <li><a class="social-link" href="#linkedin-placeholder">LinkedIn placeholder</a></li>
+            <li><a class="social-link" href="#github-placeholder">GitHub placeholder</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Alex Morgan. University demonstration project.</p>
+        <p>CMS 220 – Web Programming 1</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AM logo">
+  <rect width="64" height="64" rx="16" fill="#0B0B12"/>
+  <circle cx="44" cy="20" r="10" fill="#22D3EE" opacity="0.85"/>
+  <path d="M14 46 L28 16 L36 16 L50 46 L41 46 L38.4 39.5 H25.6 L23 46 Z M28.4 32.4 H35.6 L32 23.6 Z" fill="#A78BFA"/>
+</svg>

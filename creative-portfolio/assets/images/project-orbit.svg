@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Orbit analytics platform thumbnail">
+  <defs>
+    <linearGradient id="obg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101826"/>
+      <stop offset="100%" stop-color="#1A1230"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#obg)"/>
+  <circle cx="250" cy="200" r="118" fill="none" stroke="#2A2A3C" stroke-width="18"/>
+  <circle cx="250" cy="200" r="118" fill="none" stroke="url(#ring)" stroke-width="18" stroke-linecap="round" stroke-dasharray="520 220" transform="rotate(-90 250 200)"/>
+  <circle cx="250" cy="200" r="78" fill="none" stroke="#2A2A3C" stroke-width="14"/>
+  <circle cx="250" cy="200" r="78" fill="none" stroke="#A78BFA" stroke-width="14" stroke-linecap="round" stroke-dasharray="280 210" transform="rotate(-40 250 200)"/>
+  <circle cx="250" cy="200" r="28" fill="#191927" stroke="#22D3EE" stroke-width="3"/>
+  <rect x="400" y="56" width="188" height="84" rx="18" fill="#141421" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="420" y="76" width="70" height="10" rx="5" fill="#9292A3"/>
+  <rect x="420" y="98" width="96" height="20" rx="6" fill="#22D3EE"/>
+  <rect x="400" y="158" width="188" height="84" rx="18" fill="#141421" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="420" y="178" width="70" height="10" rx="5" fill="#9292A3"/>
+  <rect x="420" y="200" width="110" height="20" rx="6" fill="#A78BFA"/>
+  <rect x="400" y="260" width="188" height="84" rx="18" fill="#141421" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="420" y="280" width="70" height="10" rx="5" fill="#9292A3"/>
+  <rect x="420" y="302" width="84" height="20" rx="6" fill="#F5F5F7"/>
+  <path d="M48 320 C120 280 160 340 230 300" fill="none" stroke="#22D3EE" stroke-width="3" opacity="0.45"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Lumio productivity dashboard thumbnail">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B1630"/>
+      <stop offset="100%" stop-color="#0E1A24"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#lbg)"/>
+  <rect x="28" y="28" width="584" height="344" rx="22" fill="#141421" stroke="#A78BFA" stroke-opacity="0.25"/>
+  <rect x="48" y="48" width="120" height="304" rx="16" fill="#191927"/>
+  <circle cx="78" cy="78" r="10" fill="#A78BFA"/>
+  <rect x="96" y="72" width="52" height="12" rx="6" fill="#2A2A3C"/>
+  <rect x="64" y="116" width="88" height="10" rx="5" fill="#A78BFA" opacity="0.8"/>
+  <rect x="64" y="142" width="88" height="10" rx="5" fill="#2A2A3C"/>
+  <rect x="64" y="168" width="88" height="10" rx="5" fill="#2A2A3C"/>
+  <rect x="64" y="194" width="88" height="10" rx="5" fill="#2A2A3C"/>
+  <rect x="188" y="48" width="200" height="88" rx="16" fill="#191927"/>
+  <rect x="208" y="68" width="70" height="10" rx="5" fill="#9292A3"/>
+  <rect x="208" y="90" width="110" height="22" rx="6" fill="#F5F5F7"/>
+  <rect x="404" y="48" width="188" height="88" rx="16" fill="#191927"/>
+  <rect x="424" y="68" width="70" height="10" rx="5" fill="#9292A3"/>
+  <rect x="424" y="90" width="96" height="22" rx="6" fill="#22D3EE"/>
+  <rect x="188" y="152" width="404" height="200" rx="16" fill="#191927"/>
+  <rect x="220" y="250" width="36" height="72" rx="8" fill="url(#bar)"/>
+  <rect x="272" y="214" width="36" height="108" rx="8" fill="url(#bar)" opacity="0.85"/>
+  <rect x="324" y="188" width="36" height="134" rx="8" fill="url(#bar)"/>
+  <rect x="376" y="230" width="36" height="92" rx="8" fill="url(#bar)" opacity="0.75"/>
+  <rect x="428" y="170" width="36" height="152" rx="8" fill="url(#bar)"/>
+  <rect x="480" y="206" width="36" height="116" rx="8" fill="url(#bar)" opacity="0.9"/>
+  <circle cx="548" cy="188" r="28" fill="none" stroke="#22D3EE" stroke-width="8" stroke-dasharray="90 40"/>
+</svg>

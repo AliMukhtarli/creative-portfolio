@@ -1,0 +1,125 @@
+/* =========================================================
+   Responsive layout: large desktop, tablet, and mobile
+   ========================================================= */
+
+@media (min-width: 1440px) {
+  :root {
+    --container: 1280px;
+  }
+
+  .hero h1 {
+    font-size: 5.4rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .about-intro,
+  .contact-layout,
+  .cta-panel,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid,
+  .soft-skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-visual {
+    max-width: 460px;
+  }
+
+  .float-card-a {
+    left: 12px;
+  }
+
+  .float-card-b {
+    right: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 4.5rem 0;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(var(--header-h) - 1px);
+    left: 0;
+    right: 0;
+    display: grid;
+    gap: 0.35rem;
+    padding: 1rem 1.25rem 1.25rem;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    transform: translateY(-12px);
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  }
+
+  .nav-links.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+  }
+
+  .nav-links a {
+    padding: 0.85rem 1rem;
+  }
+
+  .skills-grid,
+  .split-grid,
+  .experience-grid,
+  .projects-grid,
+  .soft-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 3.5rem;
+  }
+
+  .cta-panel,
+  .footer-bottom {
+    padding: 1.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .cursor-dot,
+  .cursor-ring {
+    display: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(calc(100% - 1.5rem), var(--container));
+  }
+
+  .hero-actions,
+  .btn {
+    width: 100%;
+  }
+
+  .hero-actions {
+    display: grid;
+  }
+
+  .float-card {
+    display: none;
+  }
+}
