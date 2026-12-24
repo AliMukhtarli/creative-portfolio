@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AM logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EC logo">
   <rect width="64" height="64" rx="16" fill="#0B0B12"/>
-  <circle cx="44" cy="20" r="10" fill="#22D3EE" opacity="0.85"/>
-  <path d="M14 46 L28 16 L36 16 L50 46 L41 46 L38.4 39.5 H25.6 L23 46 Z M28.4 32.4 H35.6 L32 23.6 Z" fill="#A78BFA"/>
+  <circle cx="46" cy="18" r="9" fill="#22D3EE" opacity="0.85"/>
+  <path d="M14 20 H30 V26 H20 V30 H28 V36 H20 V40 H30 V46 H14 Z" fill="#A78BFA"/>
+  <path d="M36 33 C36 25.3 41.2 20 48.5 20 C52.2 20 55.2 21.4 57.2 23.8 L53.2 27.6 C52.1 26.4 50.5 25.6 48.6 25.6 C44.8 25.6 42.2 28.6 42.2 33 C42.2 37.4 44.8 40.4 48.6 40.4 C50.6 40.4 52.2 39.6 53.3 38.3 L57.3 42.1 C55.2 44.6 52.2 46 48.5 46 C41.2 46 36 40.7 36 33 Z" fill="#A78BFA"/>
 </svg>

@@ -1,6 +1,6 @@
-# Alex Morgan Creative Portfolio
+# Ethan Carter Creative Portfolio
 
-A premium, responsive personal portfolio and CV website for the fictional creative developer and UI designer **Alex Morgan**.
+A premium, responsive personal portfolio and CV website for the fictional creative developer and UI designer **Ethan Carter**.
 
 ## University assignment
 
